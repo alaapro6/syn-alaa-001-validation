@@ -60,4 +60,4 @@ Result: **actual matches expected.**
 ## Notes
 
 - `budget` and `constraints` are both filled in, so no warnings are raised.
-- The first generated `assumptions` entry mentions "knowledge base source files". This text is fixed in the generator and comes from the VAL-001 sample, so it does not describe an email drafting assistant. It does not affect any check, but it is worth knowing when reading the generated package.
+- The first generated `assumptions` entry mentions "knowledge base source files". This text is fixed in the generator and appears to be written for a knowledge-base project, so it does not describe an email drafting assistant. It does not affect any check, but it is worth knowing when reading the generated package.
