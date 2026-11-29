@@ -1,0 +1,26 @@
+{
+  "case_id": "SYN-ALAA-001",
+  "client_name": "Synthetic Client Co.",
+  "project_title": "AI Email Drafting Assistant",
+  "project_description": "Build an AI assistant that drafts professional emails from short user notes.",
+  "objectives": [
+    "Reduce the time users spend writing routine emails.",
+    "Produce clear, professional email drafts from brief inputs."
+  ],
+  "requirements": [
+    "Generate an email draft from short notes.",
+    "Allow the user to choose the tone of the email.",
+    "Allow the user to edit the draft before sending."
+  ],
+  "constraints": [
+    "Use synthetic data only; no real personal information.",
+    "Do not send emails automatically without user approval."
+  ],
+  "deliverables": [
+    "Project brief.",
+    "Technical scope.",
+    "Validation report."
+  ],
+  "timeline": "3 weeks",
+  "budget": "$3,000"
+}
